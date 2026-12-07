@@ -99,11 +99,3 @@ Controls and threats are mapped to **MITRE ATT&CK** in the report. Documentation
 - S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System," 2008
 
 The full reference list is in the project report.
-
-## AI use
-
-We used Claude (Anthropic) for explaining concepts, starting code, and structure for report sections. See the AI-use statement at the end of the report for details of what we did and checked ourselves.
-
-## License
-
-Course project. Not intended for reuse without the team's permission.
