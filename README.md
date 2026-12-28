@@ -2,100 +2,109 @@
 
 Course project for **ECE 457 (Computer and Network Security), Fall 2026**, Topic 10: *Build and break a blockchain*.
 
-We build a small blockchain that records the grades of the ECE457 course as a tamper-evident ledger, then attack it to measure what the design does and does not protect.
+We build a small blockchain that records course grades as a tamper-evident ledger, compare it with a naive ledger, and then attack it to measure what the design does and does not protect.
 
-> **Ethics:** everything runs inside an isolated virtual machine. Only dummy student data is used. Nothing here targets any real system, network or person.
-
-## Scenario
-
-An instructor records course grades on a ledger. Without protection, anyone with write access could change a grade without leaving evidence. In our design:
-
-- Each grade is a **transaction signed with the instructor's Ed25519 key**.
-- Transactions are grouped into **blocks**, summarized by a **Merkle root**.
-- Blocks are linked by **SHA-256 hashes**.
-- A block is accepted only after **proof-of-work**.
-- **Chain validation** re-checks everything and reports where a chain breaks.
+> **Ethics:** everything runs inside an isolated virtual machine with dummy student data. Nothing here targets a real system, network or person.
 
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| `chain.py` | The blockchain prototype: helpers, Merkle root, signed transactions, blocks with proof-of-work, chain validation, and a short attack demo |
-| `experiments.py` | Measurements: mining time against difficulty, and tamper detection over repeated trials |
+| `chain.py` | Blockchain: Merkle root, signed transactions, allowed-signer check, proof-of-work, chain validation, attack demo |
+| `naive.py` | Baseline: a plain list of grades with no protection |
+| `nodes.py` | Nodes with the longest-valid-chain rule and a chain-rewrite demo |
+| `e1_tamper.py` | E1: tamper detection |
+| `e2_forgery.py` | E2: forged and unauthorized entries |
+| `e3_mining.py` | E3: cost of proof-of-work |
+| `e4_validation.py` | E4: validation time against chain length |
+| `e5_attack.py` | E5: 51% double-spend simulation |
+| `results/` | Raw data (CSV) and graphs (PNG) |
+| `block.py` | Early exercise, superseded by `chain.py` |
 | `requirements.txt` | Python dependencies |
-| `block.py` | Early exercise: a first, simple block class. Superseded by `chain.py` **(delete this row if the file is removed)** |
 
-## Requirements
+## Lab setup
 
-- Linux (developed and tested in a Kali Linux virtual machine)
-- Python 3.10 or newer
-- Packages in `requirements.txt` (`cryptography`, `matplotlib`)
+Our lab is a Kali Linux virtual machine on VirtualBox (4 CPU cores, 6 GB RAM). Any Linux system with Python 3.10 or newer should work; we used Python 3.14.
 
-## Setup
+If `git` or `venv` is missing:
+
+```bash
+sudo apt update
+sudo apt install git python3-venv
+```
+
+Get the code and install the dependencies (this needs internet access):
 
 ```bash
 git clone https://github.com/AMZeidan229/blockchain-security-project.git
 cd blockchain-security-project
-
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Run `source .venv/bin/activate` again in every new terminal before running the scripts.
+Run `source .venv/bin/activate` again in every new terminal. The experiments themselves need no network.
 
-## Run the demo
+## Run the demos
 
 ```bash
 python chain.py
 ```
 
-It builds a four-block chain signed by the instructor's key, then runs two attacks. Expected output:
+Expected output:
 
 ```
 Clean chain: (True, None, 'ok')
 After editing a grade: (False, 1, 'transactions do not match Merkle root')
-Forged transaction: Rejected: invalid signature
+Altered after signing: Rejected: invalid signature
+Signature valid but signer not allowed: False
 ```
 
-It takes a few seconds, because each block is mined at difficulty 4. Lower `DIFFICULTY` at the top of `chain.py` to speed it up.
+```bash
+python nodes.py
+```
+
+Expected output:
+
+```
+Observer before attack: ['Student 1: F', 'Student 2: B']
+Secret chain adopted: True
+Observer after attack: ['Student 2: B']
+```
 
 ## Run the experiments
 
-```bash
-python experiments.py
-```
+Each script prints a table and writes to `results/`, **overwriting the files there**. Copy the folder first if you want to keep our data.
 
-It prints:
+| Command | What it does | Expected result |
+|---|---|---|
+| `python e1_tamper.py` | 4 attacks, 100 trials each, both ledgers | Naive detects 0%; blockchain detects 100% and names the right block |
+| `python e2_forgery.py` | 3 bad entry types, 100 trials each | Naive accepts 100%; blockchain accepts 0% |
+| `python e3_mining.py` | Difficulties 1 to 5 (100 runs; 50 at difficulty 5) | Mean attempts close to 16^d |
+| `python e4_validation.py` | Chains of 10, 50, 100, 500 blocks, difficulty 3 | Validation time grows linearly, far below mining time |
+| `python e5_attack.py` | Shares 10–60%, 1–6 confirmations, 10,000 trials each | Success rises with share and falls with confirmations below 50% |
 
-1. **Mining time** for one block at difficulties 1 to 5 (30 runs per difficulty, 10 at difficulty 5): mean and standard deviation.
-2. **Tamper detection:** the number of edited grades detected by chain validation out of 100 trials.
-
-Mining is random, so exact times change from run to run while the trend stays the same (time grows roughly 16 times per added zero). Difficulty 5 can take a few minutes on a small VM.
+E3 takes a few minutes. Mining is random and timings depend on the machine, so E3 and E4 numbers change between runs. E3 has a shorter option: `python e3_mining.py --runs 30 --runs5 10`.
 
 ## How the design works
 
-1. **Transaction:** `{sender, data, timestamp, signature}`. The signature covers the whole body, so changing any field invalidates it.
-2. **Merkle root:** transactions are hashed, then hashed in pairs until one root remains. An odd hash at a level is duplicated.
-3. **Block header:** index, timestamp, Merkle root, previous hash, nonce. The block hash is the SHA-256 of the header.
-4. **Proof-of-work:** the miner increases the nonce until the hash starts with `DIFFICULTY` zeros.
-5. **Validation** checks, for every block: the Merkle root matches the real transactions, the stored hash matches a recomputed one, the hash has the required zeros, the previous-hash link is intact, and every transaction signature is valid.
+1. **Transaction:** `{sender, data, timestamp, signature}`. The Ed25519 signature covers the other three fields.
+2. **Authorization:** the sender's public key must be in `ALLOWED_SIGNERS`.
+3. **Merkle root:** transaction hashes are paired until one remains; an odd hash is duplicated.
+4. **Block:** the SHA-256 hash covers index, timestamp, Merkle root, previous hash and nonce.
+5. **Proof-of-work:** the hash must start with `DIFFICULTY` hex zeros.
+6. **Validation:** checks the Merkle root, stored hash, proof-of-work, previous-hash link, and every signature and signer.
 
 ## Known limits
 
-- Single machine, simulated only. No real networking.
-- Low difficulty compared with real blockchains.
-- The instructor's key is generated by the program at runtime. This is not production key management.
-- A stolen signing key, or an attacker with majority mining power, can still defeat the design.
-- At this stage, `verify_transaction` checks that a signature is valid, not yet that the sender is the instructor.
+- A stolen instructor key defeats the design. Keys are created at runtime, with no secure storage or revocation.
+- A large enough mining share can rewrite history (see E5).
+- **Duplicate-transaction flaw:** in a block with three transactions, appending a copy of the third leaves the Merkle root unchanged, so validation still passes (compare CVE-2012-2459). Not fixed.
+- Deleting the last blocks is not detected by validating that copy alone.
+- A signed entry can be replayed, because there is no sequence number.
+- Grades are stored in plain text; there is no authentication or access control.
+- Nodes are simulated inside one program, with no real networking.
 
-## Standards and references
+## References
 
-Controls and threats are mapped to **MITRE ATT&CK** in the report. Documentation used for the scripts:
-
-- Python documentation: `hashlib`, `json`, `time`, `statistics`
-- `cryptography` documentation: Ed25519 signing
-- RFC 8032 (EdDSA) and NIST FIPS 180-4 (SHA-2)
-- S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System," 2008
-
-The full reference list is in the project report.
+See the project report for the full list and the AI-use statement. License: see `LICENSE`.
