@@ -8,7 +8,7 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import (
 from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
 
 DIFFICULTY = 4  # number of leading zeros required in a block hash
-
+ALLOWED_SIGNERS = set()
 
 # ---------- Step 1: helpers ----------
 def sha256_hex(data: bytes) -> str:
@@ -49,6 +49,8 @@ def make_transaction(private_key, public_hex, data):
 
 def verify_transaction(tx):
     try:
+        if tx["sender"] not in ALLOWED_SIGNERS:
+            return False  # authentic is not enough: the signer must be authorized
         body = {k: v for k, v in tx.items() if k != "signature"}
         public_key = Ed25519PublicKey.from_public_bytes(bytes.fromhex(tx["sender"]))
         public_key.verify(bytes.fromhex(tx["signature"]), to_bytes(body))
@@ -123,6 +125,7 @@ def validate_chain(chain):
 # ---------- Step 6: demo ----------
 if __name__ == "__main__":
     registrar_key, registrar_pub = generate_keys()
+    ALLOWED_SIGNERS.add(registrar_pub)
 
     chain = [make_genesis_block()]
     add_block(chain, [make_transaction(registrar_key, registrar_pub, "Student 1: A")])
@@ -132,15 +135,19 @@ if __name__ == "__main__":
 
     print("Clean chain:", validate_chain(chain))
 
-    # Attack 1 (Experiment 1): edit a grade inside an old block
+    # Attack 1: edit a grade inside an old block
     chain[1].transactions[0]["data"] = "Student 1: F"
     print("After editing a grade:", validate_chain(chain))
 
-    # Attack 2 (Experiment 2): forged transaction (changed after signing)
+    # Attack 2: entry changed after signing
     attacker_key, attacker_pub = generate_keys()
     forged = make_transaction(attacker_key, attacker_pub, "Student 5: A")
     forged["data"] = "Student 5: A+"
     try:
         add_block(chain, [forged])
     except ValueError as e:
-        print("Forged transaction:", e)
+        print("Altered after signing:", e)
+
+    # Attack 3: perfectly valid signature, but not the instructor's key
+    unauthorized = make_transaction(attacker_key, attacker_pub, "Student 5: A+")
+    print("Signature valid but signer not allowed:", verify_transaction(unauthorized))

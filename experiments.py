@@ -21,6 +21,7 @@ def mining_time(difficulty, runs=30):
 def tamper_detection(trials=100):
     chain.DIFFICULTY = 2
     key, pub = generate_keys()
+    chain.ALLOWED_SIGNERS.add(pub)
     detected = 0
     for i in range(trials):
         c = [make_genesis_block()]
