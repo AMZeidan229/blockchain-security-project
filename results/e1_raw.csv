@@ -1,0 +1,801 @@
+ledger,attack,trial,target,detected,reported_block,correct_block,reason
+naive,edit_grade,1,3,0,,0,ok
+blockchain,edit_grade,1,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,2,5,0,,0,ok
+blockchain,edit_grade,2,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,3,6,0,,0,ok
+blockchain,edit_grade,3,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,4,1,0,,0,ok
+blockchain,edit_grade,4,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,5,3,0,,0,ok
+blockchain,edit_grade,5,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,6,3,0,,0,ok
+blockchain,edit_grade,6,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,7,4,0,,0,ok
+blockchain,edit_grade,7,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,8,3,0,,0,ok
+blockchain,edit_grade,8,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,9,7,0,,0,ok
+blockchain,edit_grade,9,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,10,1,0,,0,ok
+blockchain,edit_grade,10,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,11,2,0,,0,ok
+blockchain,edit_grade,11,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,12,2,0,,0,ok
+blockchain,edit_grade,12,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,13,2,0,,0,ok
+blockchain,edit_grade,13,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,14,4,0,,0,ok
+blockchain,edit_grade,14,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,15,4,0,,0,ok
+blockchain,edit_grade,15,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,16,4,0,,0,ok
+blockchain,edit_grade,16,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,17,4,0,,0,ok
+blockchain,edit_grade,17,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,18,1,0,,0,ok
+blockchain,edit_grade,18,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,19,3,0,,0,ok
+blockchain,edit_grade,19,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,20,1,0,,0,ok
+blockchain,edit_grade,20,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,21,6,0,,0,ok
+blockchain,edit_grade,21,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,22,5,0,,0,ok
+blockchain,edit_grade,22,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,23,1,0,,0,ok
+blockchain,edit_grade,23,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,24,5,0,,0,ok
+blockchain,edit_grade,24,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,25,6,0,,0,ok
+blockchain,edit_grade,25,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,26,6,0,,0,ok
+blockchain,edit_grade,26,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,27,2,0,,0,ok
+blockchain,edit_grade,27,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,28,3,0,,0,ok
+blockchain,edit_grade,28,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,29,3,0,,0,ok
+blockchain,edit_grade,29,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,30,4,0,,0,ok
+blockchain,edit_grade,30,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,31,6,0,,0,ok
+blockchain,edit_grade,31,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,32,2,0,,0,ok
+blockchain,edit_grade,32,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,33,4,0,,0,ok
+blockchain,edit_grade,33,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,34,2,0,,0,ok
+blockchain,edit_grade,34,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,35,3,0,,0,ok
+blockchain,edit_grade,35,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,36,3,0,,0,ok
+blockchain,edit_grade,36,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,37,7,0,,0,ok
+blockchain,edit_grade,37,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,38,5,0,,0,ok
+blockchain,edit_grade,38,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,39,1,0,,0,ok
+blockchain,edit_grade,39,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,40,5,0,,0,ok
+blockchain,edit_grade,40,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,41,2,0,,0,ok
+blockchain,edit_grade,41,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,42,2,0,,0,ok
+blockchain,edit_grade,42,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,43,3,0,,0,ok
+blockchain,edit_grade,43,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,44,2,0,,0,ok
+blockchain,edit_grade,44,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,45,5,0,,0,ok
+blockchain,edit_grade,45,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,46,5,0,,0,ok
+blockchain,edit_grade,46,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,47,2,0,,0,ok
+blockchain,edit_grade,47,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,48,4,0,,0,ok
+blockchain,edit_grade,48,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,49,7,0,,0,ok
+blockchain,edit_grade,49,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,50,5,0,,0,ok
+blockchain,edit_grade,50,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,51,1,0,,0,ok
+blockchain,edit_grade,51,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,52,5,0,,0,ok
+blockchain,edit_grade,52,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,53,7,0,,0,ok
+blockchain,edit_grade,53,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,54,6,0,,0,ok
+blockchain,edit_grade,54,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,55,1,0,,0,ok
+blockchain,edit_grade,55,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,56,4,0,,0,ok
+blockchain,edit_grade,56,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,57,5,0,,0,ok
+blockchain,edit_grade,57,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,58,7,0,,0,ok
+blockchain,edit_grade,58,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,59,2,0,,0,ok
+blockchain,edit_grade,59,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,60,3,0,,0,ok
+blockchain,edit_grade,60,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,61,5,0,,0,ok
+blockchain,edit_grade,61,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,62,1,0,,0,ok
+blockchain,edit_grade,62,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,63,1,0,,0,ok
+blockchain,edit_grade,63,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,64,6,0,,0,ok
+blockchain,edit_grade,64,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,65,1,0,,0,ok
+blockchain,edit_grade,65,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,66,7,0,,0,ok
+blockchain,edit_grade,66,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,67,7,0,,0,ok
+blockchain,edit_grade,67,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,68,2,0,,0,ok
+blockchain,edit_grade,68,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,69,3,0,,0,ok
+blockchain,edit_grade,69,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,70,4,0,,0,ok
+blockchain,edit_grade,70,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,71,2,0,,0,ok
+blockchain,edit_grade,71,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,72,2,0,,0,ok
+blockchain,edit_grade,72,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,73,3,0,,0,ok
+blockchain,edit_grade,73,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,74,4,0,,0,ok
+blockchain,edit_grade,74,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,75,8,0,,0,ok
+blockchain,edit_grade,75,8,1,8,1,transactions do not match Merkle root
+naive,edit_grade,76,2,0,,0,ok
+blockchain,edit_grade,76,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,77,4,0,,0,ok
+blockchain,edit_grade,77,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,78,2,0,,0,ok
+blockchain,edit_grade,78,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,79,5,0,,0,ok
+blockchain,edit_grade,79,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,80,6,0,,0,ok
+blockchain,edit_grade,80,6,1,6,1,transactions do not match Merkle root
+naive,edit_grade,81,5,0,,0,ok
+blockchain,edit_grade,81,5,1,5,1,transactions do not match Merkle root
+naive,edit_grade,82,4,0,,0,ok
+blockchain,edit_grade,82,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,83,2,0,,0,ok
+blockchain,edit_grade,83,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,84,7,0,,0,ok
+blockchain,edit_grade,84,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,85,2,0,,0,ok
+blockchain,edit_grade,85,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,86,1,0,,0,ok
+blockchain,edit_grade,86,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,87,1,0,,0,ok
+blockchain,edit_grade,87,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,88,1,0,,0,ok
+blockchain,edit_grade,88,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,89,2,0,,0,ok
+blockchain,edit_grade,89,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,90,7,0,,0,ok
+blockchain,edit_grade,90,7,1,7,1,transactions do not match Merkle root
+naive,edit_grade,91,4,0,,0,ok
+blockchain,edit_grade,91,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,92,1,0,,0,ok
+blockchain,edit_grade,92,1,1,1,1,transactions do not match Merkle root
+naive,edit_grade,93,2,0,,0,ok
+blockchain,edit_grade,93,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,94,2,0,,0,ok
+blockchain,edit_grade,94,2,1,2,1,transactions do not match Merkle root
+naive,edit_grade,95,3,0,,0,ok
+blockchain,edit_grade,95,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,96,3,0,,0,ok
+blockchain,edit_grade,96,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,97,4,0,,0,ok
+blockchain,edit_grade,97,4,1,4,1,transactions do not match Merkle root
+naive,edit_grade,98,8,0,,0,ok
+blockchain,edit_grade,98,8,1,8,1,transactions do not match Merkle root
+naive,edit_grade,99,3,0,,0,ok
+blockchain,edit_grade,99,3,1,3,1,transactions do not match Merkle root
+naive,edit_grade,100,4,0,,0,ok
+blockchain,edit_grade,100,4,1,4,1,transactions do not match Merkle root
+naive,edit_timestamp,1,3,0,,0,ok
+blockchain,edit_timestamp,1,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,2,2,0,,0,ok
+blockchain,edit_timestamp,2,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,3,4,0,,0,ok
+blockchain,edit_timestamp,3,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,4,5,0,,0,ok
+blockchain,edit_timestamp,4,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,5,2,0,,0,ok
+blockchain,edit_timestamp,5,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,6,1,0,,0,ok
+blockchain,edit_timestamp,6,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,7,1,0,,0,ok
+blockchain,edit_timestamp,7,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,8,2,0,,0,ok
+blockchain,edit_timestamp,8,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,9,4,0,,0,ok
+blockchain,edit_timestamp,9,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,10,5,0,,0,ok
+blockchain,edit_timestamp,10,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,11,6,0,,0,ok
+blockchain,edit_timestamp,11,6,1,6,1,stored hash does not match block contents
+naive,edit_timestamp,12,7,0,,0,ok
+blockchain,edit_timestamp,12,7,1,7,1,stored hash does not match block contents
+naive,edit_timestamp,13,5,0,,0,ok
+blockchain,edit_timestamp,13,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,14,1,0,,0,ok
+blockchain,edit_timestamp,14,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,15,4,0,,0,ok
+blockchain,edit_timestamp,15,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,16,3,0,,0,ok
+blockchain,edit_timestamp,16,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,17,2,0,,0,ok
+blockchain,edit_timestamp,17,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,18,3,0,,0,ok
+blockchain,edit_timestamp,18,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,19,4,0,,0,ok
+blockchain,edit_timestamp,19,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,20,4,0,,0,ok
+blockchain,edit_timestamp,20,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,21,2,0,,0,ok
+blockchain,edit_timestamp,21,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,22,1,0,,0,ok
+blockchain,edit_timestamp,22,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,23,2,0,,0,ok
+blockchain,edit_timestamp,23,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,24,2,0,,0,ok
+blockchain,edit_timestamp,24,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,25,4,0,,0,ok
+blockchain,edit_timestamp,25,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,26,3,0,,0,ok
+blockchain,edit_timestamp,26,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,27,4,0,,0,ok
+blockchain,edit_timestamp,27,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,28,3,0,,0,ok
+blockchain,edit_timestamp,28,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,29,1,0,,0,ok
+blockchain,edit_timestamp,29,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,30,2,0,,0,ok
+blockchain,edit_timestamp,30,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,31,1,0,,0,ok
+blockchain,edit_timestamp,31,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,32,2,0,,0,ok
+blockchain,edit_timestamp,32,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,33,3,0,,0,ok
+blockchain,edit_timestamp,33,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,34,4,0,,0,ok
+blockchain,edit_timestamp,34,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,35,4,0,,0,ok
+blockchain,edit_timestamp,35,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,36,7,0,,0,ok
+blockchain,edit_timestamp,36,7,1,7,1,stored hash does not match block contents
+naive,edit_timestamp,37,2,0,,0,ok
+blockchain,edit_timestamp,37,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,38,2,0,,0,ok
+blockchain,edit_timestamp,38,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,39,2,0,,0,ok
+blockchain,edit_timestamp,39,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,40,4,0,,0,ok
+blockchain,edit_timestamp,40,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,41,2,0,,0,ok
+blockchain,edit_timestamp,41,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,42,7,0,,0,ok
+blockchain,edit_timestamp,42,7,1,7,1,stored hash does not match block contents
+naive,edit_timestamp,43,4,0,,0,ok
+blockchain,edit_timestamp,43,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,44,8,0,,0,ok
+blockchain,edit_timestamp,44,8,1,8,1,stored hash does not match block contents
+naive,edit_timestamp,45,5,0,,0,ok
+blockchain,edit_timestamp,45,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,46,2,0,,0,ok
+blockchain,edit_timestamp,46,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,47,1,0,,0,ok
+blockchain,edit_timestamp,47,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,48,6,0,,0,ok
+blockchain,edit_timestamp,48,6,1,6,1,stored hash does not match block contents
+naive,edit_timestamp,49,2,0,,0,ok
+blockchain,edit_timestamp,49,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,50,3,0,,0,ok
+blockchain,edit_timestamp,50,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,51,4,0,,0,ok
+blockchain,edit_timestamp,51,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,52,6,0,,0,ok
+blockchain,edit_timestamp,52,6,1,6,1,stored hash does not match block contents
+naive,edit_timestamp,53,2,0,,0,ok
+blockchain,edit_timestamp,53,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,54,6,0,,0,ok
+blockchain,edit_timestamp,54,6,1,6,1,stored hash does not match block contents
+naive,edit_timestamp,55,2,0,,0,ok
+blockchain,edit_timestamp,55,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,56,1,0,,0,ok
+blockchain,edit_timestamp,56,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,57,1,0,,0,ok
+blockchain,edit_timestamp,57,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,58,2,0,,0,ok
+blockchain,edit_timestamp,58,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,59,1,0,,0,ok
+blockchain,edit_timestamp,59,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,60,5,0,,0,ok
+blockchain,edit_timestamp,60,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,61,4,0,,0,ok
+blockchain,edit_timestamp,61,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,62,5,0,,0,ok
+blockchain,edit_timestamp,62,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,63,3,0,,0,ok
+blockchain,edit_timestamp,63,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,64,4,0,,0,ok
+blockchain,edit_timestamp,64,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,65,3,0,,0,ok
+blockchain,edit_timestamp,65,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,66,4,0,,0,ok
+blockchain,edit_timestamp,66,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,67,1,0,,0,ok
+blockchain,edit_timestamp,67,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,68,4,0,,0,ok
+blockchain,edit_timestamp,68,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,69,3,0,,0,ok
+blockchain,edit_timestamp,69,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,70,5,0,,0,ok
+blockchain,edit_timestamp,70,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,71,2,0,,0,ok
+blockchain,edit_timestamp,71,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,72,5,0,,0,ok
+blockchain,edit_timestamp,72,5,1,5,1,stored hash does not match block contents
+naive,edit_timestamp,73,1,0,,0,ok
+blockchain,edit_timestamp,73,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,74,8,0,,0,ok
+blockchain,edit_timestamp,74,8,1,8,1,stored hash does not match block contents
+naive,edit_timestamp,75,3,0,,0,ok
+blockchain,edit_timestamp,75,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,76,2,0,,0,ok
+blockchain,edit_timestamp,76,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,77,1,0,,0,ok
+blockchain,edit_timestamp,77,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,78,2,0,,0,ok
+blockchain,edit_timestamp,78,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,79,3,0,,0,ok
+blockchain,edit_timestamp,79,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,80,3,0,,0,ok
+blockchain,edit_timestamp,80,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,81,1,0,,0,ok
+blockchain,edit_timestamp,81,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,82,3,0,,0,ok
+blockchain,edit_timestamp,82,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,83,2,0,,0,ok
+blockchain,edit_timestamp,83,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,84,3,0,,0,ok
+blockchain,edit_timestamp,84,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,85,2,0,,0,ok
+blockchain,edit_timestamp,85,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,86,2,0,,0,ok
+blockchain,edit_timestamp,86,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,87,2,0,,0,ok
+blockchain,edit_timestamp,87,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,88,4,0,,0,ok
+blockchain,edit_timestamp,88,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,89,3,0,,0,ok
+blockchain,edit_timestamp,89,3,1,3,1,stored hash does not match block contents
+naive,edit_timestamp,90,2,0,,0,ok
+blockchain,edit_timestamp,90,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,91,6,0,,0,ok
+blockchain,edit_timestamp,91,6,1,6,1,stored hash does not match block contents
+naive,edit_timestamp,92,2,0,,0,ok
+blockchain,edit_timestamp,92,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,93,7,0,,0,ok
+blockchain,edit_timestamp,93,7,1,7,1,stored hash does not match block contents
+naive,edit_timestamp,94,4,0,,0,ok
+blockchain,edit_timestamp,94,4,1,4,1,stored hash does not match block contents
+naive,edit_timestamp,95,1,0,,0,ok
+blockchain,edit_timestamp,95,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,96,1,0,,0,ok
+blockchain,edit_timestamp,96,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,97,2,0,,0,ok
+blockchain,edit_timestamp,97,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,98,2,0,,0,ok
+blockchain,edit_timestamp,98,2,1,2,1,stored hash does not match block contents
+naive,edit_timestamp,99,1,0,,0,ok
+blockchain,edit_timestamp,99,1,1,1,1,stored hash does not match block contents
+naive,edit_timestamp,100,3,0,,0,ok
+blockchain,edit_timestamp,100,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,1,1,0,,0,ok
+blockchain,replace_hash,1,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,2,7,0,,0,ok
+blockchain,replace_hash,2,7,1,7,1,stored hash does not match block contents
+naive,replace_hash,3,1,0,,0,ok
+blockchain,replace_hash,3,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,4,2,0,,0,ok
+blockchain,replace_hash,4,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,5,2,0,,0,ok
+blockchain,replace_hash,5,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,6,2,0,,0,ok
+blockchain,replace_hash,6,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,7,4,0,,0,ok
+blockchain,replace_hash,7,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,8,5,0,,0,ok
+blockchain,replace_hash,8,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,9,1,0,,0,ok
+blockchain,replace_hash,9,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,10,1,0,,0,ok
+blockchain,replace_hash,10,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,11,1,0,,0,ok
+blockchain,replace_hash,11,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,12,1,0,,0,ok
+blockchain,replace_hash,12,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,13,1,0,,0,ok
+blockchain,replace_hash,13,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,14,5,0,,0,ok
+blockchain,replace_hash,14,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,15,4,0,,0,ok
+blockchain,replace_hash,15,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,16,5,0,,0,ok
+blockchain,replace_hash,16,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,17,1,0,,0,ok
+blockchain,replace_hash,17,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,18,3,0,,0,ok
+blockchain,replace_hash,18,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,19,4,0,,0,ok
+blockchain,replace_hash,19,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,20,1,0,,0,ok
+blockchain,replace_hash,20,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,21,3,0,,0,ok
+blockchain,replace_hash,21,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,22,4,0,,0,ok
+blockchain,replace_hash,22,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,23,1,0,,0,ok
+blockchain,replace_hash,23,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,24,2,0,,0,ok
+blockchain,replace_hash,24,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,25,2,0,,0,ok
+blockchain,replace_hash,25,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,26,2,0,,0,ok
+blockchain,replace_hash,26,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,27,4,0,,0,ok
+blockchain,replace_hash,27,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,28,1,0,,0,ok
+blockchain,replace_hash,28,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,29,4,0,,0,ok
+blockchain,replace_hash,29,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,30,1,0,,0,ok
+blockchain,replace_hash,30,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,31,5,0,,0,ok
+blockchain,replace_hash,31,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,32,1,0,,0,ok
+blockchain,replace_hash,32,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,33,5,0,,0,ok
+blockchain,replace_hash,33,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,34,3,0,,0,ok
+blockchain,replace_hash,34,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,35,1,0,,0,ok
+blockchain,replace_hash,35,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,36,8,0,,0,ok
+blockchain,replace_hash,36,8,1,8,1,stored hash does not match block contents
+naive,replace_hash,37,1,0,,0,ok
+blockchain,replace_hash,37,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,38,5,0,,0,ok
+blockchain,replace_hash,38,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,39,5,0,,0,ok
+blockchain,replace_hash,39,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,40,1,0,,0,ok
+blockchain,replace_hash,40,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,41,1,0,,0,ok
+blockchain,replace_hash,41,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,42,1,0,,0,ok
+blockchain,replace_hash,42,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,43,6,0,,0,ok
+blockchain,replace_hash,43,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,44,1,0,,0,ok
+blockchain,replace_hash,44,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,45,1,0,,0,ok
+blockchain,replace_hash,45,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,46,2,0,,0,ok
+blockchain,replace_hash,46,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,47,8,0,,0,ok
+blockchain,replace_hash,47,8,1,8,1,stored hash does not match block contents
+naive,replace_hash,48,4,0,,0,ok
+blockchain,replace_hash,48,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,49,1,0,,0,ok
+blockchain,replace_hash,49,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,50,1,0,,0,ok
+blockchain,replace_hash,50,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,51,1,0,,0,ok
+blockchain,replace_hash,51,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,52,6,0,,0,ok
+blockchain,replace_hash,52,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,53,1,0,,0,ok
+blockchain,replace_hash,53,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,54,3,0,,0,ok
+blockchain,replace_hash,54,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,55,3,0,,0,ok
+blockchain,replace_hash,55,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,56,1,0,,0,ok
+blockchain,replace_hash,56,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,57,2,0,,0,ok
+blockchain,replace_hash,57,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,58,3,0,,0,ok
+blockchain,replace_hash,58,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,59,2,0,,0,ok
+blockchain,replace_hash,59,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,60,3,0,,0,ok
+blockchain,replace_hash,60,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,61,2,0,,0,ok
+blockchain,replace_hash,61,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,62,5,0,,0,ok
+blockchain,replace_hash,62,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,63,3,0,,0,ok
+blockchain,replace_hash,63,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,64,3,0,,0,ok
+blockchain,replace_hash,64,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,65,2,0,,0,ok
+blockchain,replace_hash,65,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,66,2,0,,0,ok
+blockchain,replace_hash,66,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,67,1,0,,0,ok
+blockchain,replace_hash,67,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,68,6,0,,0,ok
+blockchain,replace_hash,68,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,69,6,0,,0,ok
+blockchain,replace_hash,69,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,70,2,0,,0,ok
+blockchain,replace_hash,70,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,71,1,0,,0,ok
+blockchain,replace_hash,71,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,72,2,0,,0,ok
+blockchain,replace_hash,72,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,73,1,0,,0,ok
+blockchain,replace_hash,73,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,74,1,0,,0,ok
+blockchain,replace_hash,74,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,75,5,0,,0,ok
+blockchain,replace_hash,75,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,76,2,0,,0,ok
+blockchain,replace_hash,76,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,77,7,0,,0,ok
+blockchain,replace_hash,77,7,1,7,1,stored hash does not match block contents
+naive,replace_hash,78,8,0,,0,ok
+blockchain,replace_hash,78,8,1,8,1,stored hash does not match block contents
+naive,replace_hash,79,5,0,,0,ok
+blockchain,replace_hash,79,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,80,4,0,,0,ok
+blockchain,replace_hash,80,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,81,2,0,,0,ok
+blockchain,replace_hash,81,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,82,4,0,,0,ok
+blockchain,replace_hash,82,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,83,4,0,,0,ok
+blockchain,replace_hash,83,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,84,2,0,,0,ok
+blockchain,replace_hash,84,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,85,7,0,,0,ok
+blockchain,replace_hash,85,7,1,7,1,stored hash does not match block contents
+naive,replace_hash,86,6,0,,0,ok
+blockchain,replace_hash,86,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,87,2,0,,0,ok
+blockchain,replace_hash,87,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,88,5,0,,0,ok
+blockchain,replace_hash,88,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,89,5,0,,0,ok
+blockchain,replace_hash,89,5,1,5,1,stored hash does not match block contents
+naive,replace_hash,90,8,0,,0,ok
+blockchain,replace_hash,90,8,1,8,1,stored hash does not match block contents
+naive,replace_hash,91,3,0,,0,ok
+blockchain,replace_hash,91,3,1,3,1,stored hash does not match block contents
+naive,replace_hash,92,1,0,,0,ok
+blockchain,replace_hash,92,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,93,4,0,,0,ok
+blockchain,replace_hash,93,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,94,2,0,,0,ok
+blockchain,replace_hash,94,2,1,2,1,stored hash does not match block contents
+naive,replace_hash,95,6,0,,0,ok
+blockchain,replace_hash,95,6,1,6,1,stored hash does not match block contents
+naive,replace_hash,96,4,0,,0,ok
+blockchain,replace_hash,96,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,97,4,0,,0,ok
+blockchain,replace_hash,97,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,98,4,0,,0,ok
+blockchain,replace_hash,98,4,1,4,1,stored hash does not match block contents
+naive,replace_hash,99,1,0,,0,ok
+blockchain,replace_hash,99,1,1,1,1,stored hash does not match block contents
+naive,replace_hash,100,8,0,,0,ok
+blockchain,replace_hash,100,8,1,8,1,stored hash does not match block contents
+naive,reorder,1,4,0,,0,ok
+blockchain,reorder,1,4,1,4,1,link to previous block is broken
+naive,reorder,2,5,0,,0,ok
+blockchain,reorder,2,5,1,5,1,link to previous block is broken
+naive,reorder,3,5,0,,0,ok
+blockchain,reorder,3,5,1,5,1,link to previous block is broken
+naive,reorder,4,3,0,,0,ok
+blockchain,reorder,4,3,1,3,1,link to previous block is broken
+naive,reorder,5,1,0,,0,ok
+blockchain,reorder,5,1,1,1,1,link to previous block is broken
+naive,reorder,6,2,0,,0,ok
+blockchain,reorder,6,2,1,2,1,link to previous block is broken
+naive,reorder,7,7,0,,0,ok
+blockchain,reorder,7,7,1,7,1,link to previous block is broken
+naive,reorder,8,2,0,,0,ok
+blockchain,reorder,8,2,1,2,1,link to previous block is broken
+naive,reorder,9,3,0,,0,ok
+blockchain,reorder,9,3,1,3,1,link to previous block is broken
+naive,reorder,10,6,0,,0,ok
+blockchain,reorder,10,6,1,6,1,link to previous block is broken
+naive,reorder,11,2,0,,0,ok
+blockchain,reorder,11,2,1,2,1,link to previous block is broken
+naive,reorder,12,5,0,,0,ok
+blockchain,reorder,12,5,1,5,1,link to previous block is broken
+naive,reorder,13,2,0,,0,ok
+blockchain,reorder,13,2,1,2,1,link to previous block is broken
+naive,reorder,14,1,0,,0,ok
+blockchain,reorder,14,1,1,1,1,link to previous block is broken
+naive,reorder,15,4,0,,0,ok
+blockchain,reorder,15,4,1,4,1,link to previous block is broken
+naive,reorder,16,6,0,,0,ok
+blockchain,reorder,16,6,1,6,1,link to previous block is broken
+naive,reorder,17,1,0,,0,ok
+blockchain,reorder,17,1,1,1,1,link to previous block is broken
+naive,reorder,18,1,0,,0,ok
+blockchain,reorder,18,1,1,1,1,link to previous block is broken
+naive,reorder,19,3,0,,0,ok
+blockchain,reorder,19,3,1,3,1,link to previous block is broken
+naive,reorder,20,1,0,,0,ok
+blockchain,reorder,20,1,1,1,1,link to previous block is broken
+naive,reorder,21,3,0,,0,ok
+blockchain,reorder,21,3,1,3,1,link to previous block is broken
+naive,reorder,22,2,0,,0,ok
+blockchain,reorder,22,2,1,2,1,link to previous block is broken
+naive,reorder,23,1,0,,0,ok
+blockchain,reorder,23,1,1,1,1,link to previous block is broken
+naive,reorder,24,2,0,,0,ok
+blockchain,reorder,24,2,1,2,1,link to previous block is broken
+naive,reorder,25,2,0,,0,ok
+blockchain,reorder,25,2,1,2,1,link to previous block is broken
+naive,reorder,26,4,0,,0,ok
+blockchain,reorder,26,4,1,4,1,link to previous block is broken
+naive,reorder,27,1,0,,0,ok
+blockchain,reorder,27,1,1,1,1,link to previous block is broken
+naive,reorder,28,5,0,,0,ok
+blockchain,reorder,28,5,1,5,1,link to previous block is broken
+naive,reorder,29,2,0,,0,ok
+blockchain,reorder,29,2,1,2,1,link to previous block is broken
+naive,reorder,30,1,0,,0,ok
+blockchain,reorder,30,1,1,1,1,link to previous block is broken
+naive,reorder,31,2,0,,0,ok
+blockchain,reorder,31,2,1,2,1,link to previous block is broken
+naive,reorder,32,1,0,,0,ok
+blockchain,reorder,32,1,1,1,1,link to previous block is broken
+naive,reorder,33,4,0,,0,ok
+blockchain,reorder,33,4,1,4,1,link to previous block is broken
+naive,reorder,34,1,0,,0,ok
+blockchain,reorder,34,1,1,1,1,link to previous block is broken
+naive,reorder,35,5,0,,0,ok
+blockchain,reorder,35,5,1,5,1,link to previous block is broken
+naive,reorder,36,2,0,,0,ok
+blockchain,reorder,36,2,1,2,1,link to previous block is broken
+naive,reorder,37,7,0,,0,ok
+blockchain,reorder,37,7,1,7,1,link to previous block is broken
+naive,reorder,38,3,0,,0,ok
+blockchain,reorder,38,3,1,3,1,link to previous block is broken
+naive,reorder,39,7,0,,0,ok
+blockchain,reorder,39,7,1,7,1,link to previous block is broken
+naive,reorder,40,2,0,,0,ok
+blockchain,reorder,40,2,1,2,1,link to previous block is broken
+naive,reorder,41,1,0,,0,ok
+blockchain,reorder,41,1,1,1,1,link to previous block is broken
+naive,reorder,42,7,0,,0,ok
+blockchain,reorder,42,7,1,7,1,link to previous block is broken
+naive,reorder,43,5,0,,0,ok
+blockchain,reorder,43,5,1,5,1,link to previous block is broken
+naive,reorder,44,2,0,,0,ok
+blockchain,reorder,44,2,1,2,1,link to previous block is broken
+naive,reorder,45,1,0,,0,ok
+blockchain,reorder,45,1,1,1,1,link to previous block is broken
+naive,reorder,46,7,0,,0,ok
+blockchain,reorder,46,7,1,7,1,link to previous block is broken
+naive,reorder,47,3,0,,0,ok
+blockchain,reorder,47,3,1,3,1,link to previous block is broken
+naive,reorder,48,4,0,,0,ok
+blockchain,reorder,48,4,1,4,1,link to previous block is broken
+naive,reorder,49,2,0,,0,ok
+blockchain,reorder,49,2,1,2,1,link to previous block is broken
+naive,reorder,50,7,0,,0,ok
+blockchain,reorder,50,7,1,7,1,link to previous block is broken
+naive,reorder,51,6,0,,0,ok
+blockchain,reorder,51,6,1,6,1,link to previous block is broken
+naive,reorder,52,1,0,,0,ok
+blockchain,reorder,52,1,1,1,1,link to previous block is broken
+naive,reorder,53,3,0,,0,ok
+blockchain,reorder,53,3,1,3,1,link to previous block is broken
+naive,reorder,54,3,0,,0,ok
+blockchain,reorder,54,3,1,3,1,link to previous block is broken
+naive,reorder,55,5,0,,0,ok
+blockchain,reorder,55,5,1,5,1,link to previous block is broken
+naive,reorder,56,3,0,,0,ok
+blockchain,reorder,56,3,1,3,1,link to previous block is broken
+naive,reorder,57,4,0,,0,ok
+blockchain,reorder,57,4,1,4,1,link to previous block is broken
+naive,reorder,58,3,0,,0,ok
+blockchain,reorder,58,3,1,3,1,link to previous block is broken
+naive,reorder,59,3,0,,0,ok
+blockchain,reorder,59,3,1,3,1,link to previous block is broken
+naive,reorder,60,3,0,,0,ok
+blockchain,reorder,60,3,1,3,1,link to previous block is broken
+naive,reorder,61,1,0,,0,ok
+blockchain,reorder,61,1,1,1,1,link to previous block is broken
+naive,reorder,62,6,0,,0,ok
+blockchain,reorder,62,6,1,6,1,link to previous block is broken
+naive,reorder,63,3,0,,0,ok
+blockchain,reorder,63,3,1,3,1,link to previous block is broken
+naive,reorder,64,1,0,,0,ok
+blockchain,reorder,64,1,1,1,1,link to previous block is broken
+naive,reorder,65,2,0,,0,ok
+blockchain,reorder,65,2,1,2,1,link to previous block is broken
+naive,reorder,66,1,0,,0,ok
+blockchain,reorder,66,1,1,1,1,link to previous block is broken
+naive,reorder,67,6,0,,0,ok
+blockchain,reorder,67,6,1,6,1,link to previous block is broken
+naive,reorder,68,7,0,,0,ok
+blockchain,reorder,68,7,1,7,1,link to previous block is broken
+naive,reorder,69,3,0,,0,ok
+blockchain,reorder,69,3,1,3,1,link to previous block is broken
+naive,reorder,70,6,0,,0,ok
+blockchain,reorder,70,6,1,6,1,link to previous block is broken
+naive,reorder,71,2,0,,0,ok
+blockchain,reorder,71,2,1,2,1,link to previous block is broken
+naive,reorder,72,1,0,,0,ok
+blockchain,reorder,72,1,1,1,1,link to previous block is broken
+naive,reorder,73,3,0,,0,ok
+blockchain,reorder,73,3,1,3,1,link to previous block is broken
+naive,reorder,74,4,0,,0,ok
+blockchain,reorder,74,4,1,4,1,link to previous block is broken
+naive,reorder,75,3,0,,0,ok
+blockchain,reorder,75,3,1,3,1,link to previous block is broken
+naive,reorder,76,8,0,,0,ok
+blockchain,reorder,76,8,1,8,1,link to previous block is broken
+naive,reorder,77,5,0,,0,ok
+blockchain,reorder,77,5,1,5,1,link to previous block is broken
+naive,reorder,78,1,0,,0,ok
+blockchain,reorder,78,1,1,1,1,link to previous block is broken
+naive,reorder,79,6,0,,0,ok
+blockchain,reorder,79,6,1,6,1,link to previous block is broken
+naive,reorder,80,2,0,,0,ok
+blockchain,reorder,80,2,1,2,1,link to previous block is broken
+naive,reorder,81,3,0,,0,ok
+blockchain,reorder,81,3,1,3,1,link to previous block is broken
+naive,reorder,82,3,0,,0,ok
+blockchain,reorder,82,3,1,3,1,link to previous block is broken
+naive,reorder,83,2,0,,0,ok
+blockchain,reorder,83,2,1,2,1,link to previous block is broken
+naive,reorder,84,4,0,,0,ok
+blockchain,reorder,84,4,1,4,1,link to previous block is broken
+naive,reorder,85,1,0,,0,ok
+blockchain,reorder,85,1,1,1,1,link to previous block is broken
+naive,reorder,86,8,0,,0,ok
+blockchain,reorder,86,8,1,8,1,link to previous block is broken
+naive,reorder,87,2,0,,0,ok
+blockchain,reorder,87,2,1,2,1,link to previous block is broken
+naive,reorder,88,3,0,,0,ok
+blockchain,reorder,88,3,1,3,1,link to previous block is broken
+naive,reorder,89,3,0,,0,ok
+blockchain,reorder,89,3,1,3,1,link to previous block is broken
+naive,reorder,90,3,0,,0,ok
+blockchain,reorder,90,3,1,3,1,link to previous block is broken
+naive,reorder,91,5,0,,0,ok
+blockchain,reorder,91,5,1,5,1,link to previous block is broken
+naive,reorder,92,2,0,,0,ok
+blockchain,reorder,92,2,1,2,1,link to previous block is broken
+naive,reorder,93,3,0,,0,ok
+blockchain,reorder,93,3,1,3,1,link to previous block is broken
+naive,reorder,94,2,0,,0,ok
+blockchain,reorder,94,2,1,2,1,link to previous block is broken
+naive,reorder,95,6,0,,0,ok
+blockchain,reorder,95,6,1,6,1,link to previous block is broken
+naive,reorder,96,3,0,,0,ok
+blockchain,reorder,96,3,1,3,1,link to previous block is broken
+naive,reorder,97,7,0,,0,ok
+blockchain,reorder,97,7,1,7,1,link to previous block is broken
+naive,reorder,98,2,0,,0,ok
+blockchain,reorder,98,2,1,2,1,link to previous block is broken
+naive,reorder,99,2,0,,0,ok
+blockchain,reorder,99,2,1,2,1,link to previous block is broken
+naive,reorder,100,1,0,,0,ok
+blockchain,reorder,100,1,1,1,1,link to previous block is broken
